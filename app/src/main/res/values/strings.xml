@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">APP1_2025_26</string>
+    <string name="nombre_alumno">David Saltiveri Civit</string>
+    <string name="primer_numero">Primer número:</string>
+    <string name="hint_numero1">Introduïx el primer número</string>
+    <string name="segundo_numero">Segon número:</string>
+    <string name="hint_numero2">Introduïx el segon número</string>
+    <string name="selecciona_operacio">Selecciona una operació:</string>
+    <string name="suma">Suma (+)</string>
+    <string name="resta">Resta (-)</string>
+    <string name="multiplicacio">Multiplicació (*)</string>
+    <string name="divisio">Divisió (/)</string>
+    <string name="potencia">Potència (^)</string>
+    <string name="modul">Mòdul (%)</string>
+    <string name="resultat">Resultat:</string>
+    <string name="resultat_default">---</string>
+</resources>
